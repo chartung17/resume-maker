@@ -55,8 +55,8 @@ public class ChrisHartungResumeInfo implements ResumeInfo {
 					+ "github.com/chartung17/photomosaic");
 	private static final Project CHESS = new Project("Chess", 2021,
 			"Programmed a game of chess in Java using the mediator design pattern, "
-					+ "then used Spring and React to turn it into a web app. Web app at "
-					+ "chartung17.github.io/chess and source code at github.com/chartung17/chess");
+					+ "then used Spring and React to turn it into a web app. Source code at "
+					+ "github.com/chartung17/chess");
 	private static final Project SUDOKU = new Project("Sudoku Solver", 2021,
 			"Wrote programs in both Python and C to quickly solve most Sudoku puzzles. "
 					+ "Source code at \n\n github.com/chartung17/sudoku-solver");
