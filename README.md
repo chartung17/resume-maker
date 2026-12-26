@@ -2,11 +2,6 @@
 
 This app is used to create a custom resume based on selected keywords.
 
-#### Running the web app:
-1. Open the app [here](https://chartung17.github.io/resume-maker/).
-2. Select any relevant keywords and then click the Compile button.
-3. Click the "Open Resume" link when it appears to open the resume in a new tab.
-
 #### Running the desktop app:
 1. Verify that a TeX distribution is installed by opening a terminal and running `pdflatex --version`. If the command is not recognized, download [MiKTeX](https://miktex.org/download).
 2. Verify that a Java Runtime Environment (JRE) is installed by opening a terminal and running `java -version`. If the command is not recognized, or if the version is earlier than 1.8, download a [JRE](https://www.oracle.com/java/technologies/javase-jre8-downloads.html).
